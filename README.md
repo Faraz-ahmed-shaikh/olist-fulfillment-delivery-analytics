@@ -1,18 +1,18 @@
-# E-commerce Fulfillment & Delivery Reliability Analytics
+# 🚚 E-commerce Fulfillment & Delivery Reliability Analytics 🛒
 
-## Project Overview
+## 🔎 Project Overview
 
 An end-to-end data analytics project focused on evaluating the fulfillment and delivery performance of Olist, a Brazilian e-commerce marketplace.
 
 The project analyzes **99,441 orders** to identify delivery bottlenecks, evaluate seller and logistics performance, and understand how delivery delays affect customer satisfaction.
 
-## Business Problem
+## 🚨 Business Problem
 
 Olist receives repeated customer complaints regarding delayed deliveries. However, the business lacks proper visibility into how frequently deliveries are delayed, which operational factors contribute to these delays and how delivery failures affect customer satisfaction.
 
 The operations team needs to understand whether delays originated during seller processing or after carrier handover, and identify the sellers, product categories and geographical regions that require greater attention.
 
-## Project Objectives
+## 🎯 Project Objectives
 
 - Measure overall delivery and fulfillment performance.
 - Evaluate seller dispatch performance and SLA compliance.
@@ -20,7 +20,7 @@ The operations team needs to understand whether delays originated during seller 
 - Analyze the relationship between delivery delays and customer reviews.
 - Provide actionable business recommendations.
 
-## Tech Stack
+## 💻 Tech Stack
 
 | Tool | Purpose |
 |---|---|
@@ -28,14 +28,14 @@ The operations team needs to understand whether delays originated during seller 
 | DuckDB SQL | Business analysis and KPI calculation |
 | Power BI & DAX | Interactive dashboards and reporting |
 
-## Dataset
+## 📊 Dataset
 
 - **Source:** [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 - **Total Orders:** 99,441
 - **Period:** September 2016 – October 2018
 - **Data:** Orders, customers, sellers, products, order items and customer reviews.
 
-## Project Workflow
+## 🔀 Project Workflow
 
 1. Business understanding and KPI definition
 2. Data exploration and quality assessment
@@ -46,7 +46,7 @@ The operations team needs to understand whether delays originated during seller 
 7. Power BI dashboard development
 8. Business insights and recommendations
 
-## Key Performance Indicators
+## ⚡ Key Performance Indicators
 
 | KPI | Result |
 |---|---:|
@@ -58,7 +58,7 @@ The operations team needs to understand whether delays originated during seller 
 | Seller Dispatch SLA Compliance | 78.76% |
 | Average Carrier Transit Time | 9.33 days |
 
-## Key Business Insights
+## 💼 Key Business Insights
 
 - **71.24%** of late deliveries occurred despite sellers dispatching orders on time, highlighting potential downstream logistics issues.
 - **43.80%** of late orders were delayed by eight days or more.
@@ -67,7 +67,7 @@ The operations team needs to understand whether delays originated during seller 
 - The late delivery rate peaked at **18.96%** in March 2018 among months with substantial order volumes.
 - Average customer review scores dropped from **4.29 to 2.27** for late deliveries, with poor reviews approximately **6.7 times as common**.
 
-## Power BI Dashboard
+## 📈 Power BI Dashboard
 
 The interactive dashboard consists of four pages with 16 KPI cards and 15 analytical visuals.
 
@@ -79,17 +79,19 @@ Overall delivery performance, delay severity, delivery trends and delay classifi
 ### 2. Order & Seller Performance
 
 Seller dispatch performance, SLA compliance, underperforming sellers and undelivered orders.
-![Order and Seller Performance](dashboard/images/order_and_seller_performance.png)
+![Order and Seller Performance](dashboard/images/order_and_seller_performance.PNG)
 
 ### 3. Logistics & Delay Analysis
 
 Geographical delivery risks, order size, delay trends and major delay contributors.
+![Logistics & Delay Analysis](dashboard/images/logistics_and_delay_analysis.PNG)
 
 ### 4. Customer Experience & Reviews
 
 Customer review scores, poor review rates and their relationship with delivery delays.
+![Customer Experience & Reviews](dashboard/images/customer_experience_and_reviews.png)
 
-## Business Recommendations
+## 📝 Business Recommendations
 
 - Investigate logistics bottlenecks and monitor carrier transit performance.
 - Prioritize high-risk interstate deliveries and geographical regions.
@@ -98,11 +100,11 @@ Customer review scores, poor review rates and their relationship with delivery d
 - Refine estimated delivery dates using historical performance.
 - Proactively communicate delivery delays to customers.
 
-## Limitations 
+## ❗ Limitations 
 The dataset does not contain carrier identifiers, actual transportation distances, warehouse capacity or detailed shipment tracking events. Therefore, the findings represent a partial root cause
 analysis rather than confirmed underlying causes.
 
-## Conclusion
+## 📍 Conclusion
 
 The analysis reveals that Olist maintains relatively strong overall delivery performance, but delayed orders represent a significant customer experience concern.
 Delays occurring after on-time dispatch, inconsistent seller performance and interstate delivery challenges are the primary areas requiring operational attention.
