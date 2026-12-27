@@ -10,7 +10,7 @@ The project analyzes **99,441 orders** to identify delivery bottlenecks, evaluat
 
 Olist receives repeated customer complaints regarding delayed deliveries. However, the business lacks proper visibility into how frequently deliveries are delayed, which operational factors contribute to these delays and how delivery failures affect customer satisfaction.
 
-The operations team needs to understand whether delays originate during seller processing or after carrier handover, and identify the sellers, product categories and geographical regions that require greater attention.
+The operations team needs to understand whether delays originated during seller processing or after carrier handover, and identify the sellers, product categories and geographical regions that require greater attention.
 
 ## Project Objectives
 
@@ -74,10 +74,12 @@ The interactive dashboard consists of four pages with 16 KPI cards and 15 analyt
 ### 1. Executive Overview
 
 Overall delivery performance, delay severity, delivery trends and delay classification.
+![Executive Overview](dashboard/images/executive_overview.png)
 
 ### 2. Order & Seller Performance
 
 Seller dispatch performance, SLA compliance, underperforming sellers and undelivered orders.
+![Order and Seller Performance](dashboard/images/order_and_seller_performance.png)
 
 ### 3. Logistics & Delay Analysis
 
@@ -105,7 +107,5 @@ analysis rather than confirmed underlying causes.
 The analysis reveals that Olist maintains relatively strong overall delivery performance, but delayed orders represent a significant customer experience concern.
 Delays occurring after on-time dispatch, inconsistent seller performance and interstate delivery challenges are the primary areas requiring operational attention.
 By strengthening logistics monitoring, improving seller accountability, refining delivery estimates and proactively managing delayed orders, Olist could improve fulfillment reliability and customer satisfaction.
-The findings provide a foundation for improving delivery reliability and customer satisfaction. However, detailed shipment tracking and carrier-level data would be required to confirm the underlying causes of delivery delays.
-##<!--  -->
 
 This project was developed independently using publicly available historical data for analytical and portfolio purposes
