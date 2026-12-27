@@ -89,7 +89,7 @@ Geographical delivery risks, order size, delay trends and major delay contributo
 ### 4. Customer Experience & Reviews
 
 Customer review scores, poor review rates and their relationship with delivery delays.
-![Customer Experience & Reviews](dashboard/images/customer_experience_and_reviews.png)
+![Customer Experience & Reviews](dashboard/images/customer_experience_and_review.PNG)
 
 ## 📝 Business Recommendations
 
