@@ -74,7 +74,7 @@ The interactive dashboard consists of four pages with 16 KPI cards and 15 analyt
 ### 1. Executive Overview
 
 Overall delivery performance, delay severity, delivery trends and delay classification.
-![Executive Overview](dashboard/images/executive_overview.png)
+![Executive Overview](dashboard/images/executive_overview.PNG)
 
 ### 2. Order & Seller Performance
 
